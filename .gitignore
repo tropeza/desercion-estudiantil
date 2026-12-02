@@ -1,0 +1,37 @@
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Checkpoints de Jupyter / Google Colab
+.ipynb_checkpoints/
+
+# Carpeta de datos y archivos de datasets
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json
+
+# Modelos entrenados y objetos serializados
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Credenciales y configuraciones de herramientas de tracking
+.env
+.comet.config
+wandb/
+mlruns/
+
+# Archivos propios del sistema operativo
+.DS_Store
+Thumbs.db
