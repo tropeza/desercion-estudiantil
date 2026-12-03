@@ -1,0 +1,143 @@
+{
+  "version_modelo": "1.0.0",
+  "fecha_entrenamiento": "2026-12-02",
+  "algoritmo": "Regresión logística (pipeline scikit-learn empaquetado con MLflow)",
+  "umbral_alerta": 0.5644,
+  "pct_alertas": 0.32,
+  "metricas_test": {
+    "auc": 0.811,
+    "recall_desertores": 0.664,
+    "precision_alertas": 0.507
+  },
+  "python": "3.13.18",
+  "scikit_learn": "1.6.1",
+  "columnas": [
+    "Age",
+    "Gender",
+    "Family_Income",
+    "Internet_Access",
+    "Study_Hours_per_Day",
+    "Attendance_Rate",
+    "Assignment_Delay_Days",
+    "Travel_Time_Minutes",
+    "Part_Time_Job",
+    "Scholarship",
+    "Stress_Index",
+    "GPA",
+    "Semester_GPA",
+    "CGPA",
+    "Semester",
+    "Department",
+    "Parental_Education"
+  ],
+  "numericas": {
+    "Age": {
+      "min": 17.0,
+      "max": 29.6,
+      "default": 21.0
+    },
+    "Family_Income": {
+      "min": 25000.0,
+      "max": 259577.0,
+      "default": 29693.0
+    },
+    "Study_Hours_per_Day": {
+      "min": 0.5,
+      "max": 8.83,
+      "default": 4.005
+    },
+    "Attendance_Rate": {
+      "min": 38.2,
+      "max": 100.0,
+      "default": 81.9
+    },
+    "Assignment_Delay_Days": {
+      "min": 0.0,
+      "max": 7.0,
+      "default": 2.0
+    },
+    "Travel_Time_Minutes": {
+      "min": 5.0,
+      "max": 74.9,
+      "default": 30.3
+    },
+    "Stress_Index": {
+      "min": 1.0,
+      "max": 10.0,
+      "default": 5.5
+    },
+    "GPA": {
+      "min": 0.0,
+      "max": 4.0,
+      "default": 2.33
+    },
+    "Semester_GPA": {
+      "min": 0.0,
+      "max": 4.0,
+      "default": 2.33
+    },
+    "CGPA": {
+      "min": 0.0,
+      "max": 4.0,
+      "default": 2.33
+    }
+  },
+  "categoricas": {
+    "Gender": {
+      "opciones": [
+        "Female",
+        "Male"
+      ],
+      "default": "Female"
+    },
+    "Internet_Access": {
+      "opciones": [
+        "No",
+        "Yes"
+      ],
+      "default": "Yes"
+    },
+    "Part_Time_Job": {
+      "opciones": [
+        "No",
+        "Yes"
+      ],
+      "default": "No"
+    },
+    "Scholarship": {
+      "opciones": [
+        "No",
+        "Yes"
+      ],
+      "default": "No"
+    },
+    "Semester": {
+      "opciones": [
+        "Year 1",
+        "Year 2",
+        "Year 3",
+        "Year 4"
+      ],
+      "default": "Year 4"
+    },
+    "Department": {
+      "opciones": [
+        "Arts",
+        "Business",
+        "CS",
+        "Engineering",
+        "Science"
+      ],
+      "default": "Arts"
+    },
+    "Parental_Education": {
+      "opciones": [
+        "Bachelor",
+        "High School",
+        "Master",
+        "PhD"
+      ],
+      "default": "Bachelor"
+    }
+  }
+}

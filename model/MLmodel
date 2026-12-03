@@ -1,0 +1,45 @@
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict_proba
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: null
+model_size_bytes: 8410
+model_uuid: 0a0b5bad40a5483ba3616c2718bb0a7d
+prompts: null
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "Age", "required": true}, {"type": "string",
+    "name": "Gender", "required": true}, {"type": "double", "name": "Family_Income",
+    "required": false}, {"type": "string", "name": "Internet_Access", "required":
+    true}, {"type": "double", "name": "Study_Hours_per_Day", "required": false}, {"type":
+    "double", "name": "Attendance_Rate", "required": true}, {"type": "long", "name":
+    "Assignment_Delay_Days", "required": true}, {"type": "double", "name": "Travel_Time_Minutes",
+    "required": true}, {"type": "string", "name": "Part_Time_Job", "required": true},
+    {"type": "string", "name": "Scholarship", "required": true}, {"type": "double",
+    "name": "Stress_Index", "required": false}, {"type": "double", "name": "GPA",
+    "required": true}, {"type": "double", "name": "Semester_GPA", "required": true},
+    {"type": "double", "name": "CGPA", "required": true}, {"type": "string", "name":
+    "Semester", "required": true}, {"type": "string", "name": "Department", "required":
+    true}, {"type": "string", "name": "Parental_Education", "required": false}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1,
+    2]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-02 23:04:06.699001'
